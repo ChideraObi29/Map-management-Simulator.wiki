@@ -1,4 +1,7 @@
+# This section shows how I am planning to use these concepts & techniques in my system.
+
 ## Polymorphic Behaviour (using override)
+
 Admin and Manager both share the function SearchUser().
 
 However, the Admin can search for all users and the Manager can only search for clients.
