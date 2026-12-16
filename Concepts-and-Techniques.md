@@ -32,4 +32,4 @@ Destroying objects pointers when the program is shut down.
 For when client cannot afford a map, unavailable maps, completing purchase.
 
 ## Operator Overloading 
-The admin can search if 2 maps have the same name.
+The manager can check if 2 maps have the same name.
