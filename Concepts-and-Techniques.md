@@ -1,33 +1,35 @@
 ## Polymorphic Behaviour (using override)
 Admin and Manager both share the function SearchUser().
 
-But the Admin can search for all users and the Manager can only search for clients.
+However, the Admin can search for all users and the Manager can only search for clients.
 
 ## Overloading 
-* Search using a map name.
-* Search using a game title.
-* Search using a map ID.
+
+The client can search maps by
+* Name
+* Game title
+* ID
 
 ## Friendship 
-Showing IDs of clients to only admin and manager.
+Showing IDs of clients to only admin and manager using the function friend.
 
 ## Static Members 
-Count registered users and how many maps are available in the system.
+Counting registered users in the system and displaying them to the admin menu section.
 
 ## Constructors 
-It would be used for maps and users
+I will constructor in classes including maps and users.
 
 ## Pointers
 Storing pointers to Map objects rather than storing the actual Map objects directly.
 
 ## Functional Pointers 
-Sorting maps by new, price and for which game they can be played.
+The function to purchase a map by a client will use a function pointer.
 
 ## Memory Management within classes
-Marketplace would handle the allocation and deallocation of Map objects.
+Destroying objects pointers when the program is shut down. 
 
 ## Exception Handling using Exception Classes (Inheriting from Exception)
-For when users cannot afford a map, searching for a non-existent user, invalid map price, 
+For when client cannot afford a map, unavailable maps, completing purchase.
 
 ## Operator Overloading 
-Check whether maps have the same name.
+The admin can search if 2 maps have the same name.
