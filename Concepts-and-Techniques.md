@@ -1,4 +1,4 @@
-# This section shows how I am planning to use these concepts & techniques in my system.
+# This section shows how I used these concepts & techniques in my system.
 
 ## Polymorphic Behaviour (using override)
 
