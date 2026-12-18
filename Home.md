@@ -23,4 +23,4 @@ They are responsible for managing these maps, which include: upload them, delete
 
 They are responsible for managing many tasks in the system including: removing users, approve them and making sure that they have a good experience.
 
-Although some of these functionality are not present in the current system, I was able to demonstrate my understanding of these 10 concepts.
+Although some of these functionality are not present in the final system, I was able to demonstrate my understanding of these 10 concepts.
