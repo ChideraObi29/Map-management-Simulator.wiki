@@ -20,7 +20,7 @@ Showing IDs of clients to only admin and manager using the function friend.
 Counting registered users in the system and displaying them to the admin menu section.
 
 ## Constructors 
-I will constructor in classes including maps and users.
+I will use constructors in classes including maps and users.
 
 ## Pointers
 Storing pointers to Map objects rather than storing the actual Map objects directly.
@@ -32,7 +32,7 @@ The function to purchase a map by a client will use a function pointer.
 Destroying objects pointers when the program is shut down. 
 
 ## Exception Handling using Exception Classes (Inheriting from Exception)
-For when client cannot afford a map, unavailable maps, completing purchase.
+For when client cannot afford a map, unavailable maps, completing purchase and more.
 
 ## Operator Overloading 
 The manager can check if 2 maps have the same name.
